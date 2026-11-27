@@ -9,6 +9,9 @@ that is tens of gigabytes of pure duplication, repeated at every event.
 DoubleTake finds those duplicate JPEGs and moves them out of the way. It never
 deletes anything, and it never touches a frame whose JPEG is the only copy.
 
+Tested on macOS and Windows. Needs Python 3.8+ with Tcl/Tk 8.6 or newer — if the
+Python you start it with can't draw a window, it finds one that can and hands over.
+
 ![The Survey screen — which folders still hold duplicates](docs/survey.png)
 
 ![The Clean screen — only the green part of the bar is ever moved](docs/clean.png)
