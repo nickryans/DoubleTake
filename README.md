@@ -270,7 +270,7 @@ wipe freely.
 
 A six-page PDF covering setup, the three screens, what the colours mean and
 troubleshooting, laid out for printing or reading offline:
-[docs/DoubleTake-Guide.pdf](docs/DoubleTake-Guide.pdf).
+[docs/DoubleTake_Guide.pdf](docs/DoubleTake_Guide.pdf).
 
 ## Licence
 
