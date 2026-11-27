@@ -266,6 +266,12 @@ wipe freely.
   reported by name rather than failing silently.
 - `Esc` stops a running job.
 
+## Field guide
+
+A six-page PDF covering setup, the three screens, what the colours mean and
+troubleshooting, laid out for printing or reading offline:
+[docs/DoubleTake-Guide.pdf](docs/DoubleTake-Guide.pdf).
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
