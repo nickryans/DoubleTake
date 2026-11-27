@@ -1,0 +1,25 @@
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Built app bundles and icons the build scripts generate
+DoubleTake.app/
+DoubleTake-icon.ico
+AppIcon.icns
+
+# DoubleTake's own output, in case anyone runs it inside the repo
+_QUARANTINE_camera_jpegs/
+Scan*.csv
+Photo folders*.xlsx
+Photo folders*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS cruft
+.DS_Store
+Thumbs.db
